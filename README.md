@@ -2,11 +2,7 @@
 
 An intelligent PDF chatbot that uses RAG (Retrieval-Augmented Generation) to answer questions about your uploaded documents. Built with LangChain, LangGraph, Next.js, and Supabase.
 
-## Author
-
-**Developed by:** [Your Name]
-
----
+ 
 
 ## Tech Stack
 
